@@ -1,0 +1,8 @@
+¿Por qué es importante que las comunidades puedan registrar y consultar reportes o incidencias en una plataforma tecnológica?
+
+Es clave porque deja una evidencia real de cada daño hecho, Todo queda guardado de forma ordenada con un ID automático
+además, al consultar la lista juntos hay total transparencia en la comunidad
+así se evitan chismes y los problemas del barrio se solucionan mucho más rápido y mas eficiente de forma ordenada
+
+Un ejemplo seria, los vecinos del barrio detectan que se rompieron varios tubos de agua potable y el agua no fluye
+entonces con una herramienta tecnologica, los reportes se guardan  y asi es mejor encontrar soluciones sostenibles para el barrio

@@ -1,0 +1,20 @@
+Explicación de la prueba-reportes   programadores-para-la-paz
+
+- Mandamos una petición POST con los datos del alumbrado publico 
+El servidor proceso todo, guardo el objeto en el arreglo vacio que se llama reportes y le asignó el id 1 de forma ordenada
+
+- Luego, al consultar la ruta GET, el servidor nos devolvió la lista completa con la información almacenada en formato JSON 
+La respuesta obtenida fue:
+
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
+
+
+Esto demuestra que el sistema funciona perfectamente en el sistema. 
+El POST sirve para registrar las incidencias de los ciudadanos en la memoria del servidor, 
+y el GET funciona como una consulta limpia para listar todos los problemas acumulados en tiempo real.
